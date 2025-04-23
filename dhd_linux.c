@@ -3920,7 +3920,7 @@ dhd_dpc_tasklet_dispatcher_work(struct work_struct * work)
 
 	DHD_INFO(("%s:\n", __FUNCTION__));
 
-	dhd_sched_dpc(&dhd->pub);
+	tasklet_schedule(&dhd->tasklet);
 }
 
 void
